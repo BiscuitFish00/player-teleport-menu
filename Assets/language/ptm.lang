@@ -1,0 +1,148 @@
+{
+  "@prefix": "ptm",
+  "go": {
+    "en": "Go to player…",
+    "zh-cn": "传送至玩家…",
+    "zh-tw": "傳送至玩家…"
+  },
+  "bring": {
+    "en": "Bring player…",
+    "zh-cn": "拉来玩家…",
+    "zh-tw": "拉來玩家…"
+  },
+  "goto_title": {
+    "en": "Go to player",
+    "zh-cn": "传送至玩家",
+    "zh-tw": "傳送至玩家"
+  },
+  "bring_title": {
+    "en": "Bring player",
+    "zh-cn": "拉来玩家",
+    "zh-tw": "拉來玩家"
+  },
+  "empty": {
+    "en": "No other players",
+    "zh-cn": "暂无其他玩家",
+    "zh-tw": "暫無其他玩家"
+  },
+  "chat": {
+    "en": "Chat commands",
+    "zh-cn": "聊天指令",
+    "zh-tw": "聊天指令"
+  },
+  "notify": {
+    "en": "Notify players",
+    "zh-cn": "通知玩家",
+    "zh-tw": "通知玩家"
+  },
+  "preview": {
+    "en": "Preview icons",
+    "zh-cn": "预览图标",
+    "zh-tw": "預覽圖示"
+  },
+  "denied": {
+    "en": "Permission denied",
+    "zh-cn": "没有传送权限",
+    "zh-tw": "沒有傳送權限"
+  },
+  "cooldown": {
+    "en": "Teleport on cooldown",
+    "zh-cn": "传送冷却中",
+    "zh-tw": "傳送冷卻中"
+  },
+  "invalid": {
+    "en": "Choose two different players. Check for duplicate names.",
+    "zh-cn": "请指定两名不同的玩家，检查昵称是否重名",
+    "zh-tw": "請指定兩名不同的玩家，檢查暱稱是否重複"
+  },
+  "unavailable": {
+    "en": "Player unavailable or seated",
+    "zh-cn": "玩家不可用或在座位上",
+    "zh-tw": "玩家無法傳送或已就座"
+  },
+  "unsafe": {
+    "en": "No safe space nearby",
+    "zh-cn": "附近没有安全落脚点",
+    "zh-tw": "附近沒有安全落腳點"
+  },
+  "icons": {
+    "en": "Show icons",
+    "zh-cn": "显示图标",
+    "zh-tw": "顯示圖示"
+  },
+  "recent": {
+    "en": "Recent players",
+    "zh-cn": "最近使用",
+    "zh-tw": "最近使用"
+  },
+  "limit": {
+    "en": "Recent player limit",
+    "zh-cn": "最近使用人数",
+    "zh-tw": "最近使用人數"
+  },
+  "clear": {
+    "en": "Clear history",
+    "zh-cn": "清空记录",
+    "zh-tw": "清空紀錄"
+  },
+  "roles": {
+    "en": "Permissions",
+    "zh-cn": "权限设置",
+    "zh-tw": "權限設定"
+  },
+  "grants": {
+    "en": "Player access",
+    "zh-cn": "玩家授权",
+    "zh-tw": "玩家授權"
+  },
+  "everyone": {
+    "en": "Everyone",
+    "zh-cn": "所有人",
+    "zh-tw": "所有人"
+  },
+  "trusted": {
+    "en": "Authorized players & admins",
+    "zh-cn": "已授权玩家及管理员",
+    "zh-tw": "已授權玩家及管理員"
+  },
+  "admins": {
+    "en": "Admins & host",
+    "zh-cn": "管理员及房主",
+    "zh-tw": "管理員及房主"
+  },
+  "owner": {
+    "en": "Host only",
+    "zh-cn": "仅房主",
+    "zh-tw": "僅房主"
+  },
+  "disabled": {
+    "en": "Disabled",
+    "zh-cn": "禁用",
+    "zh-tw": "停用"
+  },
+  "tele": {
+    "en": "Player to player",
+    "zh-cn": "指定玩家传送",
+    "zh-tw": "指定玩家傳送"
+  },
+  "delay": {
+    "en": "Cooldown (seconds)",
+    "zh-cn": "冷却时间（秒）",
+    "zh-tw": "冷卻時間（秒）"
+  },
+  "bypass": {
+    "en": "Admins skip cooldown",
+    "zh-cn": "管理员免冷却",
+    "zh-tw": "管理員免冷卻"
+  },
+  "prefix": {
+    "en": "Command prefix",
+    "zh-cn": "指令前缀",
+    "zh-tw": "指令前綴"
+  },
+  "commands_off": {
+    "en": "Chat commands are disabled",
+    "zh-cn": "聊天指令已关闭",
+    "zh-tw": "聊天指令已停用"
+  }
+}
